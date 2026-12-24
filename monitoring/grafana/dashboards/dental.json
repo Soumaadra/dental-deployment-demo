@@ -65,7 +65,7 @@
     },
     {
       "id": 3,
-      "title": "Client and server error rate",
+      "title": "Errors per second",
       "type": "timeseries",
       "gridPos": {
         "x": 0,
