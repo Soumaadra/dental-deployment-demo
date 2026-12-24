@@ -45,4 +45,4 @@ GitHub Actions tests and builds the API, then starts a temporary Compose deploym
 
 Use `docker compose ps` to check services and `docker compose logs app` for JSON request logs. If a dashboard is empty, check the Prometheus target and generate traffic again. Stop with `docker compose down` to retain the named volumes. Stop your Codespace separately if using one.
 
-ChatGPT assisted with implementation, configuration, tests, documentation and debugging.
+ChatGPT and Claude helped explain concepts such as Prometheus’s rate() function, debug errors and review drafts. ChatGPT also helped write the code, tests, deployment files and report.
